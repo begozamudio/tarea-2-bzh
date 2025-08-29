@@ -1,0 +1,26 @@
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  font-size: 1rem;
+  margin: 20px;
+  background-color: #FFC5D3;
+  color: #17080d;
+}
+p {
+  margin:20px
+}
+}
+h1 {
+ text-align: center;
+  font-size: 2.5rem;
+  margin-top: 1.5em;
+  margin-bottom: 0.75em;
+  color: #17080d;
+}
+h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 1.5em;
+  margin-bottom: 0.75em;
+  color: #17080d;
+}
